@@ -1,0 +1,672 @@
+# Copyright (C) 2026 Beryl Apps
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T11:44:35+00:00\n"
+"Project-Id-Version: MeasureFlow — Measurement Price Calculator for WooCommerce 1.2.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/measureflow-for-woocommerce\n"
+"X-Domain: measureflow-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: measureflow-for-woocommerce.php:3
+msgid "MeasureFlow — Measurement Price Calculator for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: measureflow-for-woocommerce.php:4
+msgid "https://measureflow.berylapps.com"
+msgstr ""
+
+#. Description of the plugin
+#: measureflow-for-woocommerce.php:5
+msgid "Accurate measurement, area, weight, and box-coverage price calculator for WooCommerce with native HPOS, Checkout Blocks, and Elementor support."
+msgstr ""
+
+#. Author of the plugin
+#: measureflow-for-woocommerce.php:12
+msgid "Beryl Apps"
+msgstr ""
+
+#. Author URI of the plugin
+#: measureflow-for-woocommerce.php:13
+msgid "https://berylapps.com"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:74
+#: includes/Admin/SettingsPage.php:35
+#: includes/Admin/SettingsPage.php:36
+#: includes/Admin/SettingsPage.php:163
+msgid "MeasureFlow"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:105
+msgid "Quick Industry Presets"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:107
+msgid "Flooring Box (m²)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:108
+msgid "Tile Box (sq ft)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:109
+msgid "Curtain Fabric (m)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:110
+msgid "Bulk Material (kg)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:112
+msgid "Preset applied. Set your Regular Price in the General tab and save."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:120
+msgid "Enable MeasureFlow"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:121
+msgid "Calculate product price dynamically from customer measurements."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:130
+msgid "Pricing Mode"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:133
+msgid "User-Defined (Price per Unit)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:134
+msgid "Quantity-Based (Box / Roll Coverage)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:143
+msgid "Calculator Type"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:153
+msgid "Pricing Unit"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:163
+msgid "Coverage per Box / Roll"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:164
+msgid "Used in Quantity-Based mode (in the Pricing Unit, e.g. 1.44 m² per box)."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:175
+msgid "Box / Roll Price Basis"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:176
+msgid "Choose whether the product Regular/Sale price is per Box/Roll or per Pricing Unit (e.g. per m², auto-multiplied by coverage)."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:181
+msgid "Price is per Box / Roll"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:182
+msgid "Price is per Pricing Unit (e.g. / m², auto-multiplied by coverage)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:191
+msgid "Minimum Line Price"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:192
+msgid "Optional minimum charge for small custom measurements."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:209
+msgid "Length Input Unit"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:220
+msgid "Width Input Unit"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:231
+msgid "Area Input Unit"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:242
+msgid "Weight Input Unit"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:255
+msgid "Min Total Measurement"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:264
+msgid "Max Total Measurement"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:273
+msgid "Custom Unit Label"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:274
+msgid "Optional display override (e.g. sq ft, linear m)."
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:284
+msgid "Calculator Theme Skin"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:287
+#: includes/Admin/SettingsPage.php:242
+msgid "Minimal Card (Modern Clean)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:288
+#: includes/Admin/SettingsPage.php:243
+msgid "Architect Grid (Precision Spec)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:289
+#: includes/Admin/SettingsPage.php:244
+msgid "Soft Pill (Home & Decor)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:298
+msgid "Show Price Unit Suffix"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:307
+#: includes/Engine/TypeRegistry.php:111
+#: includes/Engine/TypeRegistry.php:143
+#: includes/Engine/TypeRegistry.php:147
+#: includes/Engine/TypeRegistry.php:178
+msgid "Length"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:308
+#: includes/Engine/TypeRegistry.php:112
+#: includes/Engine/TypeRegistry.php:179
+msgid "Width"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:309
+#: includes/Engine/TypeRegistry.php:161
+msgid "Area"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:310
+#: includes/Engine/TypeRegistry.php:189
+#: includes/Engine/TypeRegistry.php:193
+msgid "Weight"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:322
+msgid "Per-Field Min / Max / Step Rules & Custom Labels (Optional)"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:324
+msgid "Dimension"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:325
+msgid "Custom Label"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:326
+msgid "Min"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:327
+msgid "Max"
+msgstr ""
+
+#: includes/Admin/ProductMetaTab.php:328
+msgid "Step"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:71
+msgid "Default calculator skin saved."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:85
+msgid "Sample product created."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:91
+msgid "Could not create the sample product. Verify WooCommerce is active."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:114
+msgid "Belgian Linen Curtain Fabric (Sample)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:127
+msgid "European White Oak Flooring (Sample)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:164
+msgid "Measurement, area, weight, and box-coverage pricing for WooCommerce."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:175
+msgid "Edit Product"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:178
+msgid "View in Storefront"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:184
+msgid "MeasureFlow sections"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:185
+msgid "Quick Start & Defaults"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:186
+msgid "Pro Add-Ons & Migration"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:203
+msgid "Setup in 3 Steps"
+msgstr ""
+
+#. translators: %s: link to WooCommerce Products list
+#: includes/Admin/SettingsPage.php:209
+#, php-format
+msgid "Open any simple or variable product in %s, or create a sample product below."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:210
+msgid "Products"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:214
+msgid "In the Product Data box, open the MeasureFlow tab and pick a Quick Industry Preset (Flooring Box, Tile Box, Curtain Fabric, or Bulk Material)."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:215
+msgid "Set the product Regular Price in the General tab, save, and test dimensions on the product page. For Elementor or Block Themes, drop in the MeasureFlow Calculator widget or block."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:220
+msgid "Create a Sample Product"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:221
+msgid "Publish one pre-configured product to test live calculation, cart recalculation, and Checkout Blocks immediately."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:225
+msgid "Sample preset"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:227
+msgid "European White Oak Flooring — Box Coverage (1.85 m² / box, $42/m²)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:228
+msgid "Belgian Linen Curtain Fabric — Price per Meter ($28/m)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:230
+msgid "Create Sample Product"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:235
+msgid "Store Default Calculator Skin"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:236
+msgid "Applied automatically to newly configured products. Individual products can still override this setting."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:240
+msgid "Default skin"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:246
+msgid "Save Default"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:252
+msgid "Documentation"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:254
+msgid "Support Forum"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:256
+msgid "Leave a Review"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:266
+msgid "MeasureFlow Pro is Active"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:267
+msgid "Manage your license, category bulk rules, CSV import, and SkyVerge migrator from the MeasureFlow Pro workspace."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:269
+msgid "Open MeasureFlow Pro"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:277
+msgid "Length, Area (L x W), Single Area, Weight & Box/Roll Coverage"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:277
+#: includes/Admin/SettingsPage.php:278
+#: includes/Admin/SettingsPage.php:279
+#: includes/Admin/SettingsPage.php:280
+msgid "Included"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:278
+msgid "Authoritative Server-Side Cart & Checkout Blocks Recalculation"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:279
+msgid "European Comma Decimals (3,5) & Imperial Fractions (12 1/2)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:280
+msgid "Native HPOS, Elementor Widget, Gutenberg Block & 3 Skins"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:281
+msgid "Perimeter, Surface Area, Volume & Room Walls Calculators"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:281
+#: includes/Admin/SettingsPage.php:282
+#: includes/Admin/SettingsPage.php:283
+#: includes/Admin/SettingsPage.php:284
+#: includes/Admin/SettingsPage.php:285
+#: includes/Admin/SettingsPage.php:286
+#: includes/Admin/SettingsPage.php:287
+#: includes/Admin/SettingsPage.php:288
+msgid "Pro"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:282
+msgid "Multi-Room Measurement Totals & Printable Estimate Sheet"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:283
+msgid "Cutting Overage / Waste % (Optional or Required)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:284
+msgid "Frontend Metric / Imperial Unit Switcher"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:285
+msgid "Tiered Volume Pricing Tables & Variation Overrides"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:286
+msgid "Per-Unit Decimal Inventory & Dynamic Shipping Weight"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:287
+msgid "Area-Linked Add-On Accessories (Underlay, Adhesive, Trim)"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:288
+msgid "Category Bulk Templates, CSV Import & 1-Click SkyVerge Migrator"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:292
+msgid "Free Core vs. Optional Pro Add-On"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:293
+msgid "MeasureFlow Free is permanently usable under GPLv2+ with no license key required. Add MeasureFlow Pro when you need multi-room totals, cutting waste %, tiered pricing, linked accessories, or 1-click SkyVerge migration."
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:297
+msgid "Capability"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:298
+msgid "Free Core"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:299
+msgid "MeasureFlow Pro"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:313
+msgid "View Pro Pricing"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:314
+msgid "Try Interactive Pro Sandbox"
+msgstr ""
+
+#: includes/Engine/TypeRegistry.php:157
+msgid "Area (Single Input)"
+msgstr ""
+
+#: includes/Engine/TypeRegistry.php:171
+msgid "Area (Length × Width)"
+msgstr ""
+
+#: includes/Frontend/CalculatorRenderer.php:242
+msgid "Calculate Your Measurements"
+msgstr ""
+
+#. translators: %s: minimum allowed measurement
+#: includes/Frontend/CalculatorRenderer.php:254
+#, php-format
+msgid "Min: %s"
+msgstr ""
+
+#. translators: %s: maximum allowed measurement
+#: includes/Frontend/CalculatorRenderer.php:258
+#, php-format
+msgid "Max: %s"
+msgstr ""
+
+#: includes/Frontend/CalculatorRenderer.php:354
+#: includes/WooCommerce/CartPricing.php:390
+msgid "Total Measurement"
+msgstr ""
+
+#: includes/Frontend/CalculatorRenderer.php:359
+msgid "Boxes Needed"
+msgstr ""
+
+#: includes/Frontend/CalculatorRenderer.php:364
+msgid "Estimated Total"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:43
+#: assets/js/measureflow-block-editor.js:23
+msgid "MeasureFlow Calculator"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:61
+#: assets/js/measureflow-block-editor.js:55
+msgid "Calculator Settings"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:68
+msgid "Product ID (0 = Current Product)"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:72
+msgid "Leave 0 inside an Elementor Single Product Template to auto-detect the product."
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:79
+#: assets/js/measureflow-block-editor.js:65
+msgid "Theme Skin"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:83
+#: assets/js/measureflow-block-editor.js:68
+msgid "Inherit Product Setting"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:84
+#: assets/js/measureflow-block-editor.js:69
+msgid "Minimal Card"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:85
+#: assets/js/measureflow-block-editor.js:70
+msgid "Architect Grid"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:86
+#: assets/js/measureflow-block-editor.js:71
+msgid "Soft Pill"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:94
+#: assets/js/measureflow-block-editor.js:78
+msgid "Show Standalone Add to Cart Button"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:96
+msgid "Yes"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:97
+msgid "No"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:100
+msgid "Enable when placing this widget on a standalone landing page outside a WooCommerce Add to Cart form."
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:122
+msgid "MeasureFlow Calculator Preview"
+msgstr ""
+
+#: includes/Integrations/Elementor/CalculatorWidget.php:124
+msgid "Enable MeasureFlow on this product or set a Product ID in widget settings to preview live fields."
+msgstr ""
+
+#: includes/Plugin.php:97
+msgid "Quick Start"
+msgstr ""
+
+#: includes/Plugin.php:98
+msgid "Docs"
+msgstr ""
+
+#: includes/Plugin.php:101
+msgid "Get Pro"
+msgstr ""
+
+#: includes/Plugin.php:111
+msgid "MeasureFlow — Measurement Price Calculator for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#. translators: 1: number of boxes/rolls, 2: total covered measurement, 3: unit label
+#: includes/WooCommerce/CartPricing.php:398
+#, php-format
+msgid "%1$d boxes (covers %2$s %3$s)"
+msgstr ""
+
+#: includes/WooCommerce/CartPricing.php:404
+msgid "Coverage"
+msgstr ""
+
+#. translators: 1: measurement unit label, 2: formatted box price, 3: coverage value
+#: includes/WooCommerce/CatalogDisplay.php:61
+#, php-format
+msgid "/ %1$s (%2$s / box of %3$s %1$s)"
+msgstr ""
+
+#. translators: 1: coverage numeric value, 2: measurement unit label
+#: includes/WooCommerce/CatalogDisplay.php:72
+#, php-format
+msgid "/ box (covers %1$s %2$s)"
+msgstr ""
+
+#. translators: %s: measurement unit label
+#: includes/WooCommerce/CatalogDisplay.php:78
+#, php-format
+msgid "/ %s"
+msgstr ""
+
+#: includes/WooCommerce/CatalogDisplay.php:112
+msgid "Select Measurements"
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:76
+msgid "Please enter product measurements on the product page before adding to cart."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:136
+msgid "Whether MeasureFlow calculation is active for this cart item."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:142
+msgid "Raw calculated measurement in pricing unit."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:148
+msgid "Effective calculated measurement in the pricing unit."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:154
+msgid "Canonical pricing unit."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:160
+msgid "Number of boxes or rolls required."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:166
+msgid "Total area or quantity covered by required packages."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:172
+msgid "Authoritative unit price."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:178
+msgid "Authoritative line price."
+msgstr ""
+
+#: includes/WooCommerce/StoreApiIntegration.php:184
+msgid "Normalized dimensional inputs submitted by the shopper."
+msgstr ""
+
+#: assets/js/measureflow-block-editor.js:24
+msgid "Display the MeasureFlow measurement price calculator for the current or selected WooCommerce product."
+msgstr ""
+
+#: assets/js/measureflow-block-editor.js:57
+msgid "Product ID (0 = current product)"
+msgstr ""
+
+#: assets/js/measureflow-block-editor.js:89
+msgid "MeasureFlow Measurement Price Calculator"
+msgstr ""
+
+#: assets/js/measureflow-block-editor.js:94
+msgid "Product ID: "
+msgstr ""
+
+#: assets/js/measureflow-block-editor.js:95
+msgid "Auto-detects the current WooCommerce product on render."
+msgstr ""

@@ -1,0 +1,104 @@
+/* MeasureFlow WP-Admin Styles (Product Data Tab + Quick Start Settings) */
+
+.mf-is-hidden {
+	display: none !important;
+}
+
+.mf-preset-bar {
+	padding: 12px 14px;
+	border-bottom: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.mf-preset-bar__label {
+	display: block;
+	font-weight: 600;
+	color: #1d2327;
+	margin: 0 0 8px;
+}
+
+.mf-preset-bar__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.mf-preset-bar__status {
+	margin: 8px 0 0;
+	font-size: 12px;
+	color: #007017;
+	min-height: 16px;
+}
+
+.mf-constraints-group {
+	padding: 8px 12px 12px;
+}
+
+.mf-constraints-summary {
+	cursor: pointer;
+	font-weight: 600;
+	padding: 4px 0;
+}
+
+.mf-constraints-table {
+	margin-top: 8px;
+}
+
+/* WooCommerce -> MeasureFlow Settings Page */
+.mf-settings-wrap {
+	max-width: 860px;
+}
+
+.mf-settings-lead {
+	font-size: 14px;
+	color: #50575e;
+	margin-top: 4px;
+}
+
+.mf-nav-tabs {
+	margin-top: 16px;
+}
+
+.mf-settings-section {
+	margin-top: 20px;
+	padding-bottom: 20px;
+	border-bottom: 1px solid #dcdcde;
+}
+
+.mf-settings-section h2 {
+	margin: 0 0 8px;
+	font-size: 16px;
+}
+
+.mf-setup-steps {
+	margin: 8px 0 0 18px;
+	line-height: 1.6;
+}
+
+.mf-inline-form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-top: 10px;
+}
+
+.mf-inline-form select {
+	min-width: 300px;
+}
+
+.mf-compare-table {
+	margin-top: 12px;
+}
+
+.mf-pro-actions {
+	margin-top: 14px;
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.mf-settings-footer {
+	margin-top: 16px;
+	color: #50575e;
+}

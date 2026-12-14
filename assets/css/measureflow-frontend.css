@@ -1,0 +1,222 @@
+/**
+ * MeasureFlow Frontend Calculator Styles
+ * Scoped strictly under .mf-calc with CSS custom properties for Elementor & theme isolation.
+ */
+
+.mf-calc {
+	--mf-bg: #ffffff;
+	--mf-surface: #f8fafc;
+	--mf-border: #e2e8f0;
+	--mf-text: #0f172a;
+	--mf-muted: #64748b;
+	--mf-accent: #0f766e;
+	--mf-accent-soft: #f0fdfa;
+	--mf-error-bg: #fef2f2;
+	--mf-error-text: #b91c1c;
+	--mf-radius: 12px;
+
+	box-sizing: border-box;
+	width: 100%;
+	margin: 16px 0 20px;
+	padding: 18px;
+	background: var(--mf-bg);
+	border: 1px solid var(--mf-border);
+	border-radius: var(--mf-radius);
+	color: var(--mf-text);
+	font-family: inherit;
+	line-height: 1.45;
+}
+
+.mf-calc *,
+.mf-calc *::before,
+.mf-calc *::after {
+	box-sizing: border-box;
+}
+
+.mf-calc .mf-calc__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	margin-bottom: 14px;
+}
+
+.mf-calc .mf-calc__title {
+	font-size: 0.95rem;
+	font-weight: 600;
+	color: var(--mf-text);
+}
+
+.mf-calc .mf-calc__badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 3px 10px;
+	border-radius: 999px;
+	background: var(--mf-accent-soft);
+	color: var(--mf-accent);
+	font-size: 0.78rem;
+	font-weight: 600;
+}
+
+.mf-calc .mf-calc__fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.mf-calc .mf-field {
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+.mf-calc .mf-field__label {
+	font-size: 0.85rem;
+	font-weight: 500;
+	color: var(--mf-text);
+	margin: 0;
+}
+
+.mf-calc .mf-field__control {
+	display: flex;
+	align-items: stretch;
+	border: 1px solid var(--mf-border);
+	border-radius: 8px;
+	background: #ffffff;
+	overflow: hidden;
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mf-calc .mf-field__control:focus-within {
+	border-color: var(--mf-accent);
+	box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.12);
+}
+
+.mf-calc .mf-field--invalid .mf-field__control {
+	border-color: var(--mf-error-text);
+}
+
+.mf-calc .mf-field__input {
+	flex: 1 1 auto;
+	min-width: 0;
+	border: 0 !important;
+	background: transparent !important;
+	padding: 9px 12px !important;
+	font-size: 0.95rem;
+	color: var(--mf-text);
+	outline: none !important;
+	box-shadow: none !important;
+}
+
+.mf-calc .mf-field__unit {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 11px;
+	background: var(--mf-surface);
+	border-left: 1px solid var(--mf-border);
+	color: var(--mf-muted);
+	font-size: 0.82rem;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.mf-calc .mf-field__hint {
+	font-size: 0.76rem;
+	color: var(--mf-muted);
+}
+
+.mf-calc .mf-calc__error {
+	margin: 0 0 12px;
+	padding: 9px 12px;
+	border-radius: 8px;
+	background: var(--mf-error-bg);
+	color: var(--mf-error-text);
+	font-size: 0.84rem;
+	font-weight: 500;
+}
+
+.mf-calc .mf-calc__summary {
+	background: var(--mf-surface);
+	border: 1px solid var(--mf-border);
+	border-radius: 10px;
+	padding: 12px 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.mf-calc .mf-summary__row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	font-size: 0.88rem;
+}
+
+.mf-calc .mf-summary__label {
+	color: var(--mf-muted);
+}
+
+.mf-calc .mf-summary__value {
+	color: var(--mf-text);
+	font-weight: 600;
+}
+
+.mf-calc .mf-summary__row--price {
+	padding-top: 8px;
+	margin-top: 2px;
+	border-top: 1px dashed var(--mf-border);
+}
+
+.mf-calc .mf-summary__price {
+	font-size: 1.12rem;
+	font-weight: 700;
+	color: var(--mf-accent);
+}
+
+.measureflow-price-suffix {
+	font-size: 0.85em;
+	font-weight: 400;
+	opacity: 0.82;
+}
+
+/* Skin 1: Minimal Card */
+.mf-skin-minimal-card {
+	box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+/* Skin 2: Architect Grid (precision engineering aesthetic) */
+.mf-skin-architect-grid {
+	--mf-bg: #fcfcfd;
+	--mf-surface: #f1f5f9;
+	--mf-border: #cbd5e1;
+	--mf-accent: #1d4ed8;
+	--mf-accent-soft: #eff6ff;
+	--mf-radius: 4px;
+	border-left: 4px solid var(--mf-accent);
+}
+
+.mf-skin-architect-grid .mf-summary__value,
+.mf-skin-architect-grid .mf-summary__price {
+	font-variant-numeric: tabular-nums;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Skin 3: Soft Pill (warm home & decor aesthetic) */
+.mf-skin-soft-pill {
+	--mf-bg: #fffdf9;
+	--mf-surface: #f8f4ee;
+	--mf-border: #e7dfd5;
+	--mf-accent: #9a3412;
+	--mf-accent-soft: #ffedd5;
+	--mf-radius: 18px;
+}
+
+.mf-skin-soft-pill .mf-field__control {
+	border-radius: 12px;
+}
+
+.mf-skin-soft-pill .mf-calc__summary {
+	border-radius: 14px;
+}
